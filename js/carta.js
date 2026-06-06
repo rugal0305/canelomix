@@ -617,7 +617,7 @@ function sendOrderWhatsApp() {
         let itemTotal = (item.basePrice + modsTotal) * item.qty;
         total += itemTotal;
 
-        message += `*${item.qty}x* ${item.name} `;
+        message += `Categoría: ${item.category} -> *${item.qty}x* ${item.name} `;
         if (item.size !== 'Estándar') message += `(_${item.size}_) `;
         message += `-> *${formatCOP(itemTotal)}*\n`;
         
