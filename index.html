@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canelo Mix | Comidas Rápidas Costeñas</title>
+    <meta name="description" content="Disfruta de la mejor carta de salchipapas, suizos, patacones, hamburguesas, perros calientes y pizzas. Pide a domicilio por WhatsApp. ¡Sabor costeño único!">
+    <meta name="keywords" content="comida rapida, canelo mix, salchipapas, suizos, patacones, perros calientes, degranados, asados, pizzas, domicilio, monteria">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Canelo Mix | Comidas Rápidas Costeñas">
+    <meta property="og:description" content="Disfruta de la mejor carta de salchipapas, suizos, patacones, hamburguesas y pizzas. Pide a domicilio por WhatsApp.">
+    <meta property="og:image" content="assets/canelomixcarta.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Canelo Mix | Comidas Rápidas Costeñas">
+    <meta name="twitter:description" content="Disfruta de la mejor carta de salchipapas, suizos, patacones, hamburguesas y pizzas. Pide a domicilio por WhatsApp.">
+    <meta name="twitter:image" content="assets/canelomixcarta.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Playfair+Display:wght@700;900&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/transitions.css">
+</head>
+<body class="antialiased">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="navbar-header">
+        <nav class="navbar section-shell">
+            <a href="#inicio" class="navbar-logo" id="nav-logo-link">
+                <img src="assets/logo.png" alt="Canelo Mix" class="logo-img" style="max-height: 48px; border-radius: 8px;">
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <div class="navbar-links">
+                <a href="carta.html" class="nav-link">Carta Digital</a>
+                <a href="#carta-fisica" class="nav-link">Carta PDF</a>
+                <a href="#beneficios" class="nav-link">Beneficios</a>
+                <a href="#galeria" class="nav-link">Galería</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+
+            <!-- Header Action Buttons -->
+            <div class="navbar-actions">
+                <a href="https://wa.me/573023241312" class="btn btn-secondary nav-wa-btn" target="_blank" rel="noreferrer">
+                    WhatsApp
+                </a>
+                <a href="carta.html" class="btn btn-primary">
+                    Pedir Online
+                </a>
+                <!-- Theme Toggle Button -->
+                <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Cambiar tema">
+                    <i data-lucide="moon" id="theme-toggle-icon"></i>
+                </button>
+                <!-- Mobile Cart Toggle Button (Redirige a la carta si no está en ella) -->
+                <a href="carta.html" class="mobile-cart-toggle" id="open-cart-btn" aria-label="Ver Carrito">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge-count" id="cart-nav-badge">0</span>
+                </a>
+                <!-- Hamburger Menu Toggle -->
+                <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle-btn" aria-label="Abrir menú de navegación">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Dropdown Menu -->
+        <div class="mobile-dropdown-menu" id="mobile-dropdown-menu">
+            <div class="mobile-nav-links">
+                <a href="carta.html" class="mobile-nav-link">Carta Digital</a>
+                <a href="#carta-fisica" class="mobile-nav-link">Carta PDF</a>
+                <a href="#beneficios" class="mobile-nav-link">Beneficios</a>
+                <a href="#galeria" class="mobile-nav-link">Galería</a>
+                <a href="#contacto" class="mobile-nav-link">Contacto</a>
+                <a href="carta.html" class="btn btn-primary w-full">Pedir Online</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-bg">
+                <div class="hero-overlay"></div>
+                <div class="hero-grid-pattern"></div>
+            </div>
+            
+            <div class="section-shell hero-container">
+                <div class="hero-content scroll-reveal">
+                    <p class="hero-badge">
+                        <span class="badge-dot"></span>
+                        El sabor que enamora
+                    </p>
+                    <h1 class="hero-title">
+                        CANELO <span class="highlight">MIX</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Las mejores salchipapas, suizos, patacones crujientes, hamburguesas y pizzas. Sabor costeño único preparado en el acto.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="carta.html" class="btn btn-primary hero-btn-large">Ver Carta Digital</a>
+                        <a href="#carta-fisica" class="btn btn-outline hero-btn-large">Ver Carta Física</a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <p class="stat-value">100%</p>
+                            <p class="stat-label">Sabor Costeño</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="stat-value">Express</p>
+                            <p class="stat-label">Domicilios Rápidos</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="stat-value">4.9/5</p>
+                            <p class="stat-label">Valoración Clientes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA MENU SECTOR -->
+        <section id="carta-cta" class="menu-cta-section">
+            <div class="decorative-glow"></div>
+            
+            <div class="section-shell menu-cta-container">
+                <div class="menu-cta-content scroll-reveal">
+                    <p class="section-tag">🔥 NUESTRA CARTA DIGITAL</p>
+                    <h2 class="section-title">Arma tu Pedido en Línea</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Explora nuestro catálogo interactivo con todas nuestras deliciosas opciones de salchipapas, suizos, patacones, hamburguesas, perros calientes, combos, jugos naturales, pizzas, salvajadas y ensaladas. Agrega tus platos favoritos al carrito y envíanos tu orden directo a nuestro WhatsApp. 
+                    </p>
+                    
+                    <div class="cta-features-grid">
+                        <div class="cta-feature-item">
+                            <i data-lucide="shopping-bag" class="feature-icon-lucide" style="color: var(--color-primary); margin-bottom: 8px;"></i>
+                            <h4>Carrito Interactivo</h4>
+                            <p>Suma tus platos favoritos y controla los precios en tiempo real.</p>
+                        </div>
+                        <div class="cta-feature-item">
+                            <i data-lucide="truck" class="feature-icon-lucide" style="color: var(--color-primary); margin-bottom: 8px;"></i>
+                            <h4>Despacho Veloz</h4>
+                            <p>Envíanos tu ubicación exacta y te lo llevamos calientito en minutos.</p>
+                        </div>
+                        <div class="cta-feature-item">
+                            <i data-lucide="message-square" class="feature-icon-lucide" style="color: var(--color-primary); margin-bottom: 8px;"></i>
+                            <h4>Pedido WhatsApp</h4>
+                            <p>Sin intermediarios, atención directa y personalizada por chat.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-action-wrapper">
+                        <a href="carta.html" class="btn btn-primary btn-cta-large">
+                            Ir a la Carta & Hacer Pedido ➔
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="menu-cta-visual scroll-reveal">
+                    <div class="visual-card">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Comidas Rápidas" class="visual-img">
+                        <div class="visual-badge-floating">
+                            <span class="pulse-ring"></span>
+                            🔥 El Sabor Único
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARTA FÍSICA / PDF IMAGE VIEW SECTION -->
+        <section id="carta-fisica" class="physical-menu-section" style="border-top: 1px solid rgba(0, 0, 0, 0.08); padding-block: 80px;">
+            <div class="section-shell">
+                <!-- Section Header -->
+                <div class="section-header scroll-reveal">
+                    <p class="section-tag">📄 MENÚ ORIGINAL</p>
+                    <h2 class="section-title">Nuestra Carta Física</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Mira el diseño original de nuestro menú. Puedes hojearlo directamente aquí página por página.
+                    </p>
+                </div>
+
+                <!-- Viewer Container -->
+                <div class="menu-viewer-container scroll-reveal">
+                    <div class="menu-viewer-frame">
+                        <div class="menu-drag-scroll" id="menu-drag-scroll">
+                            <img src="assets/canelomixcarta.png" alt="Carta página 1" class="menu-viewer-image" id="physical-menu-img">
+                        </div>
+                    </div>
+                    
+                    <div class="menu-viewer-controls" style="margin-top: 20px;">
+                        <button type="button" class="btn btn-outline" id="viewer-prev-btn"><i data-lucide="chevron-left" class="icon-inline"></i> Anterior</button>
+                        <span class="viewer-page-indicator" id="viewer-page-indicator" style="font-weight: bold; color: var(--color-secondary);">Página 1 de 3</span>
+                        <button type="button" class="btn btn-outline" id="viewer-next-btn">Siguiente <i data-lucide="chevron-right" class="icon-inline"></i></button>
+                    </div>
+                    
+                    <div class="menu-viewer-actions" style="margin-top: 15px;">
+                        <button type="button" class="btn btn-primary" id="open-fullscreen-btn">
+                            <i data-lucide="maximize-2" class="icon-inline"></i> Ver Carta Completa
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFITS SECTION -->
+        <section id="beneficios" class="benefits-section">
+            <div class="section-shell benefits-grid">
+                <div class="benefits-header scroll-reveal">
+                    <p class="section-tag">¿Por qué elegirnos?</p>
+                    <h2 class="section-title">El secreto está en el sabor de nuestra tierra</h2>
+                    <p class="section-subtitle">
+                        Descubre por qué somos la esquina favorita para picar y saborear la mejor comida rápida. Ingredientes de primera calidad cocinados al momento.
+                    </p>
+                </div>
+
+                <div class="benefits-cards scroll-reveal">
+                    <article class="benefit-card">
+                        <p class="benefit-metric">Auténtico</p>
+                        <h3 class="benefit-title">Sabor Costeño</h3>
+                        <p class="benefit-desc">Nuestras combinaciones y sazones rinden homenaje a las tradicionales comidas de la costa.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <p class="benefit-metric">Express</p>
+                        <h3 class="benefit-title">Despacho Veloz</h3>
+                        <p class="benefit-desc">Enviamos tu pedido volando para que disfrutes de tu queso gratinado bien caliente y en su punto.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <p class="benefit-metric">Fresco</p>
+                        <h3 class="benefit-title">Ingredientes Frescos</h3>
+                        <p class="benefit-desc">Vegetales frescos, carnes selectas y pan horneado a diario para brindarte la mayor calidad.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <p class="benefit-metric">Secreto</p>
+                        <h3 class="benefit-title">Sazón de la Casa</h3>
+                        <p class="benefit-desc">El toque secreto del Canelo que hace que cada salchipapa y perro caliente sea adictivo.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="galeria" class="gallery-section">
+            <div class="section-shell">
+                <div class="gallery-header scroll-reveal">
+                    <div class="gallery-title-wrapper">
+                        <p class="section-tag">Galería</p>
+                        <h2 class="section-title">Visuales de Nuestra Cocina</h2>
+                    </div>
+                    <p class="gallery-subtitle-text">
+                        En Canelo Mix preparamos cada plato con pasión para llevar el sabor más crujiente y gratinado directamente a tu paladar.
+                    </p>
+                </div>
+
+                <div class="gallery-grid scroll-reveal">
+                    <figure class="gallery-item item-large">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=84" alt="Nuestra Cocina" loading="lazy">
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <h3>Nuestra Cocina</h3>
+                            <p>Ingredientes listos para el toque maestro.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=84" alt="Salchipapas Especiales" loading="lazy">
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <h3>Perros y Salchipapas</h3>
+                            <p>Preparados al momento con queso gratinado y tocineta.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contacto" class="contact-section">
+            <div class="section-shell contact-grid">
+                <div class="contact-info scroll-reveal">
+                    <p class="section-tag">Contacto</p>
+                    <h2 class="section-title">Realiza tus Pedidos por Chat</h2>
+                    <p class="section-subtitle">
+                        Escríbenos directamente para domicilios o consultas. Estaremos listos para responderte de inmediato y alistar tu pedido.
+                    </p>
+                    
+                    <div class="business-hours-card">
+                        <h4><i data-lucide="clock" class="icon-inline"></i> Horarios de Atención</h4>
+                        <p id="business-hours-text">Todos los días, 4:00 p.m. - 12:00 a.m.</p>
+                    </div>
+
+                    <!-- Map Frame -->
+                    <div class="map-container">
+                        <iframe
+                          src="https://maps.google.com/maps?q=8.734839,-75.877273&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                          width="100%"
+                          height="280"
+                          style="border: 0;"
+                          allowfullscreen=""
+                          loading="lazy"
+                          referrerpolicy="no-referrer-when-downgrade"
+                          title="Ubicación Canelo Mix"
+                          class="google-map"
+                        ></iframe>
+                    </div>
+
+                    <div class="contact-direct-actions">
+                        <a href="https://wa.me/573023241312" class="btn btn-primary nav-wa-btn" target="_blank" rel="noreferrer">
+                            WhatsApp Principal
+                        </a>
+                        <a href="https://maps.app.goo.gl/pTayiVyjPP9fgSLdA" class="btn btn-secondary" id="google-maps-btn" target="_blank" rel="noreferrer">
+                            <i data-lucide="map-pin" class="icon-inline"></i> Cómo Llegar
+                        </a>
+                        <a href="tel:+573023241312" class="btn btn-outline" id="call-direct-btn">
+                            <i data-lucide="phone" class="icon-inline"></i> Llamar al Negocio
+                        </a>
+                    </div>
+                </div>
+
+                <!-- General Contact Form -->
+                <div class="contact-form-container scroll-reveal">
+                    <form class="glass-form" id="general-contact-form">
+                        <h3 class="form-title">Escríbenos</h3>
+                        <div class="form-fields-wrapper">
+                            <label class="form-label" for="contact-name">
+                                <span>Tu nombre completo <span class="required-star">*</span></span>
+                                <input type="text" id="contact-name" name="name" placeholder="Ej. Carlos Ramos" required>
+                            </label>
+                            
+                            <label class="form-label" for="contact-phone">
+                                <span>Número celular (WhatsApp) <span class="required-star">*</span></span>
+                                <input type="tel" id="contact-phone" name="phone" placeholder="Ej. 302 324 1312" required>
+                            </label>
+                            
+                            <label class="form-label" for="contact-message">
+                                <span>Escribe tu pedido detallado <span class="required-star">*</span></span>
+                                <textarea id="contact-message" name="message" rows="4" placeholder="Ej. Hola Canelo Mix, deseo pedir una Salchipapa Especial y un Perro Especial. Mi dirección es Calle 15 #4-20" required></textarea>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-full form-submit-btn">
+                            Enviar Mensaje por WhatsApp
+                        </button>
+                        <p class="form-disclaimer">
+                            * Al enviar, se abrirá WhatsApp con el mensaje estructurado de tu pedido.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="section-shell footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrapper" style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                    <img src="assets/logo.png" alt="Canelo Mix" class="footer-logo-img" style="max-height: 48px; border-radius: 8px;">
+                    <h2 class="footer-title" style="color: var(--color-secondary); margin: 0; font-size: 22px;">CANELO MIX</h2>
+                </div>
+                <p class="footer-slogan">Comidas Rápidas Costeñas. El sabor que enamora de nuestra tierra.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-heading">Secciones</h3>
+                <div class="footer-links-list">
+                    <a href="carta.html">Carta Digital</a>
+                    <a href="#carta-fisica">Carta PDF</a>
+                    <a href="#beneficios">Beneficios</a>
+                    <a href="#galeria">Galería</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+
+            <div class="footer-hours">
+                <h3 class="footer-heading">Horario</h3>
+                <p class="footer-hours-text" style="font-size: 14px; margin-bottom: 12px; color: rgba(255, 255, 255, 0.85);">
+                    Todos los días: 4:00 p.m. - 12:00 a.m.
+                </p>
+                <!-- Dynamic shop status widget -->
+                <div id="shop-status-widget" class="shop-status-widget">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Calculando...</span>
+                </div>
+            </div>
+            
+            <div class="footer-social">
+                <h3 class="footer-heading">Síguenos</h3>
+                <div class="social-circle-container" id="social-badges-container">
+                    <!-- Injected by JavaScript based on CONFIG -->
+                </div>
+            </div>
+        </div>
+        
+        <div class="section-shell footer-copyright">
+            <p>Copyright &copy; <span id="footer-year">2026</span> CANELO MIX. Todos los derechos reservados.</p>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button type="button" class="scroll-to-top-btn" id="scroll-to-top-btn" aria-label="Volver arriba">
+            <i data-lucide="arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/573023241312" class="floating-wa-btn nav-wa-btn" aria-label="WhatsApp" target="_blank" rel="noreferrer">
+        <!-- WhatsApp Official SVG Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="30" height="30">
+            <path fill="#fff" d="M4.9 43.3l2.7-9.9C5.9 30.6 5 27.4 5 24 5 13.5 13.5 5 24 5s19 8.5 19 19-8.5 19-19 19c-3.2 0-6.2-.8-8.8-2.3L4.9 43.3z"/>
+            <path fill="#25d366" d="M24 7c-9.4 0-17 7.6-17 17 0 3.1.8 6 2.3 8.5l.5.8-1.9 6.9 7.1-1.9.8.5C17.9 40.2 20.9 41 24 41c9.4 0 17-7.6 17-17S33.4 7 24 7z"/>
+            <path fill="#fff" d="M35.2 31.4c-.4 1.2-2.2 2.2-3.2 2.3-.9.1-2 .1-3.2-.2-1.9-.5-3.3-1.2-5.5-3-3.5-2.9-5.8-7.2-6-7.5-.2-.3-1.5-2-1.5-3.9 0-1.8.9-2.7 1.3-3.1.4-.4.8-.5 1.1-.5h.8c.3 0 .6.1.8.7l1.3 3.1c.1.3.1.6-.1.8l-.4.7c-.2.3-.3.4-.1.7.5 1 1.5 2.4 2.5 3.2 1.4 1.1 2.4 1.5 2.8 1.7.3.1.5.1.7-.1l.9-1.1c.3-.3.5-.3.8-.2l2.8 1.3c.3.1.6.3.6.6.1.6 0 2.2-.4 3.3z"/>
+        </svg>
+    </a>
+
+    <!-- FLOATING CART BUTTON (Redirige a la carta si tiene items) -->
+    <a href="carta.html" class="floating-cart-trigger" id="floating-cart-trigger" aria-label="Ver carrito" style="display: none;">
+        <span class="pulse-ring"></span>
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-badge-count floating-badge" id="cart-floating-badge">0</span>
+    </a>
+
+    <!-- FULLSCREEN PHYSICAL MENU MODAL -->
+    <div class="fullscreen-menu-modal" id="fullscreen-menu-modal" aria-hidden="true" role="dialog">
+        <header class="fullscreen-modal-header">
+            <button type="button" class="btn btn-primary close-modal-btn" id="close-fullscreen-btn"><i data-lucide="x" class="icon-inline"></i> <span>Cerrar Carta</span></button>
+            
+            <div class="zoom-controls-wrapper">
+                <button type="button" class="btn btn-outline zoom-btn" id="modal-zoom-out-btn" aria-label="Alejar"><i data-lucide="zoom-out" class="icon-inline"></i></button>
+                <span class="zoom-level-indicator" id="modal-zoom-indicator">100%</span>
+                <button type="button" class="btn btn-outline zoom-btn" id="modal-zoom-in-btn" aria-label="Acercar"><i data-lucide="zoom-in" class="icon-inline"></i></button>
+            </div>
+
+            <button type="button" class="btn btn-outline rotate-modal-btn" id="rotate-fullscreen-btn"><i data-lucide="rotate-cw" class="icon-inline"></i> <span>Girar Carta</span></button>
+        </header>
+ 
+        <div class="fullscreen-modal-body">
+            <!-- Modal navigation arrows -->
+            <button type="button" class="modal-nav-arrow left" id="modal-prev-btn" aria-label="Página anterior"><i data-lucide="chevron-left"></i></button>
+            
+            <div class="fullscreen-modal-image-container">
+                <img src="assets/canelomixcarta.png" alt="Carta página completa" class="fullscreen-modal-image" id="fullscreen-modal-img">
+            </div>
+ 
+            <button type="button" class="modal-nav-arrow right" id="modal-next-btn" aria-label="Siguiente página"><i data-lucide="chevron-right"></i></button>
+        </div>
+ 
+        <footer class="fullscreen-modal-footer">
+            <button type="button" class="btn btn-outline" id="modal-footer-prev-btn"><i data-lucide="chevron-left" class="icon-inline"></i> Anterior</button>
+            <span class="modal-page-indicator" id="modal-page-indicator">Página 1 de 3</span>
+            <button type="button" class="btn btn-outline" id="modal-footer-next-btn">Siguiente <i data-lucide="chevron-right" class="icon-inline"></i></button>
+        </footer>
+    </div>
+
+    <!-- Script tags shared + local -->
+    <script src="js/page-effects.js"></script>
+    <script src="js/menu-data.js"></script>
+    <script src="js/index.js"></script>
+    <script>
+        // Set copyright footer year dynamically
+        document.getElementById('footer-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
