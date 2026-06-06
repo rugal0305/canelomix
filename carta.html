@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Canelo Mix - Menú Digital Interactivo</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -90,16 +90,16 @@
         </div>
     </header>
 
-    <!-- Digital Menu Sub-Header Bar (Fixed justo bajo el navbar global) -->
+    <!-- Digital Menu Sub-Header Bar (Se desplaza con el scroll) -->
     <header id="carta-subheader" class="z-[90] bg-white/90 dark:bg-zinc-950/95 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800 py-3 px-4 shadow-md text-zinc-800 dark:text-zinc-200">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
             <!-- Brand Info Block -->
-            <div class="flex items-center gap-3">
+         <!--   <div class="flex items-center gap-3">
                 <div>
                     <h2 class="text-xs md:text-sm text-zinc-500 dark:text-zinc-400 font-medium italic">Sabor que enamora</h2>
                     <p class="text-[10px] text-zinc-400 dark:text-zinc-500">Precios en pesos colombianos (COP)</p>
                 </div>
-            </div>
+            </div> -->
 
             <!-- View Modes / Search Access -->
             <div class="flex flex-wrap items-center justify-center gap-3 w-full md:w-auto">
@@ -436,7 +436,7 @@
     </footer>
 
     <!-- PRE-ORDER PLANNER MODAL (CART DETAILED SLIDE-OUT) -->
-    <div id="cart-modal" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex justify-end transition-opacity duration-300 opacity-0 pointer-events-none">
+    <div id="cart-modal" class="fixed inset-0 z-[2000] bg-black/50 backdrop-blur-sm flex justify-end transition-opacity duration-300 opacity-0 pointer-events-none">
         <div class="bg-white dark:bg-zinc-950 w-full max-w-md h-full shadow-2xl flex flex-col justify-between border-l border-zinc-200 dark:border-zinc-800 translate-x-full transition-transform duration-300" id="cart-sidebar">
             <!-- Modal Header -->
             <div class="p-4 border-b border-zinc-100 dark:border-zinc-900 flex items-center justify-between">
@@ -479,7 +479,7 @@
     </div>
 
     <!-- ITEM DETAIL MODAL (With Adiciones Modifier) -->
-    <div id="item-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-200 opacity-0 pointer-events-none">
+    <div id="item-modal" class="fixed inset-0 z-[2000] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-200 opacity-0 pointer-events-none">
         <div class="bg-white dark:bg-zinc-950 w-full max-w-lg rounded-2xl border border-zinc-200 dark:border-zinc-800 overflow-hidden shadow-2xl transform scale-95 transition-transform duration-200" id="item-modal-container">
             <!-- Modal Header -->
             <div class="p-4 border-b border-zinc-150 dark:border-zinc-900 flex justify-between items-start">
@@ -546,7 +546,7 @@
     </div>
 
     <!-- TOAST MESSAGE NOTIFICATION -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-yellow-400 text-black font-bold py-2.5 px-6 rounded-full shadow-2xl text-xs z-50 flex items-center gap-2 opacity-0 scale-90 pointer-events-none transition-all duration-300">
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-yellow-400 text-black font-bold py-2.5 px-6 rounded-full shadow-2xl text-xs z-[2100] flex items-center gap-2 opacity-0 scale-90 pointer-events-none transition-all duration-300">
         <i data-lucide="check-circle" class="w-4 h-4"></i> <span id="toast-msg">¡Agregado exitosamente!</span>
     </div>
 
@@ -558,29 +558,6 @@
     <script>
         // Set copyright footer year dynamically
         document.getElementById('footer-year').textContent = new Date().getFullYear();
-
-        // Ajustar padding del body según la altura real del sub-header fijo
-        // Se corre varias veces porque Tailwind CDN aplica estilos de forma asíncrona
-        (function () {
-            var NAVBAR_H = 70; // altura del navbar global (px)
-            function ajustarPadding() {
-                var sub = document.getElementById('carta-subheader');
-                if (!sub) return;
-                var subH = sub.offsetHeight;
-                if (subH < 20) return; // ignorar si aún no está renderizado
-                document.body.style.paddingTop = (NAVBAR_H + subH) + 'px';
-            }
-            // Correr inmediatamente, a 100ms, 300ms y 700ms para capturar estilos de Tailwind CDN
-            ajustarPadding();
-            setTimeout(ajustarPadding, 100);
-            setTimeout(ajustarPadding, 300);
-            setTimeout(ajustarPadding, 700);
-            window.addEventListener('resize', ajustarPadding);
-            window.addEventListener('orientationchange', function() {
-                // En cambio de orientación esperar un poco más
-                setTimeout(ajustarPadding, 200);
-            });
-        })();
     </script>
 </body>
 </html>

@@ -54,6 +54,7 @@ body {
     color: var(--text-main);
     overflow-x: hidden;
     transition: background-color 0.3s ease, color 0.3s ease;
+    touch-action: manipulation;
 }
 
 /* SHELL LAYOUT - igual que index.css */
@@ -62,19 +63,15 @@ body {
     margin-inline: auto;
 }
 
-/* ── Sub-header de carta: siempre fijo bajo el navbar global ── */
+/* ── Sub-header de carta: no fijo, se desplaza con el scroll ── */
 #carta-subheader {
-    position: fixed;
-    top: 70px;         /* justo debajo del navbar global (70px) */
-    left: 0;
-    right: 0;
-    width: 100%;
+    position: relative;
     z-index: 90;
 }
 
-/* Padding inicial del body mientras JS mide la altura real */
+/* Compensar la barra de navegación global fija */
 body {
-    padding-top: 140px; /* 70px navbar + ~70px sub-header (JS lo ajusta exacto) */
+    padding-top: 70px;
 }
 
 .title-brand {

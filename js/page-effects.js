@@ -137,44 +137,9 @@
 
 
     // ─────────────────────────────────────────────
-    // NAVEGACIÓN ENTRE PÁGINAS — mostrar loader al hacer click
-    // El loader aparece en la página ACTUAL y luego navega (3 segundos)
+    // NAVEGACIÓN ENTRE PÁGINAS
+    // El loader se muestra únicamente al cargar la nueva página.
     // ─────────────────────────────────────────────
-    function isInternalPage(href) {
-        if (!href) return false;
-        if (href.charAt(0) === '#') return false;
-        if (href.startsWith('tel:') || href.startsWith('mailto:') || href.startsWith('javascript:')) return false;
-        if (href.startsWith('http') && !href.includes(window.location.hostname)) return false;
-        return (
-            href.includes('carta.html') ||
-            href.includes('index.html') ||
-            href === './' ||
-            href === '/'
-        );
-    }
-
-    function navigateTo(href) {
-        showLoader();
-        // Reiniciamos el tiempo para que la nueva página también muestre 2.5s
-        setTimeout(function () {
-            window.location.href = href;
-        }, 3000);
-    }
-
-    // Captura en fase de captura (antes de cualquier otro handler)
-    document.addEventListener('click', function (e) {
-        var link = e.target;
-        while (link && link.tagName !== 'A') { link = link.parentElement; }
-        if (!link) return;
-        if (link.target === '_blank') return;
-
-        var href = link.getAttribute('href');
-        if (isInternalPage(href)) {
-            e.preventDefault();
-            e.stopPropagation();
-            navigateTo(href);
-        }
-    }, true); // ← capture = máxima fiabilidad
 
 
     // ─────────────────────────────────────────────
@@ -238,6 +203,19 @@
             })();
         }
     };
+
+    // ─────────────────────────────────────────────
+    // DESHABILITAR ZOOM EN MÓVILES (PINCH-TO-ZOOM Y GESTURES)
+    // ─────────────────────────────────────────────
+    document.addEventListener('touchstart', function (event) {
+        if (event.touches.length > 1) {
+            event.preventDefault();
+        }
+    }, { passive: false });
+
+    document.addEventListener('gesturestart', function (event) {
+        event.preventDefault();
+    });
 
 
     // ─────────────────────────────────────────────
